@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Profil Mahasiswa</title>
+  <!-- jQuery lokal -->
+  <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+  <script src="script.js" defer></script>
+
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      background-color: #f0f8ff;
+      text-align: center;
+      margin: 40px;
+    }
+
+    h1 {
+      color: #007acc;
+    }
+
+    #profil {
+      background-color: #e6f2ff;
+      border: 2px solid #007acc;
+      border-radius: 15px;
+      width: 300px;
+      margin: 20px auto;
+      padding: 20px;
+      box-shadow: 0 0 10px rgba(0,0,0,0.1);
+    }
+
+    #foto {
+      width: 120px;
+      border-radius: 50%;
+      transition: transform 0.3s;
+    }
+
+    button {
+      margin: 5px;
+      padding: 8px 12px;
+      border: none;
+      border-radius: 5px;
+      background-color: #007acc;
+      color: white;
+      cursor: pointer;
+    }
+
+    button:hover {
+      background-color: #005fa3;
+    }
+  </style>
+</head>
+<body>
+
+  <h1 id="judul">Profil Mahasiswa</h1>
+
+  <div id="profil">
+    <img id="foto" src="zahra.jpg" alt="Foto Mahasiswa" />
+    <h2 id="nama">Salsabilla Az-Zahra</h2>
+    <p id="nim">NIM: 2411501015</p>
+    <p id="jurusan">Teknologi Informasi</p>
+  </div>
+
+  <button id="ubahwarna">Ubah Warna Kotak</button>
+  <button id="sembunyikan">Sembunyikan</button>
+  <button id="tampilkan">Tampilkan</button>
+  <button id="animasi">Animasi</button>
+
+</body>
+</html>
